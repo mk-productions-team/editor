@@ -1,0 +1,11 @@
+[package]
+name = "editor"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+editor_ui.workspace = true
+bevy.workspace = true
+bevy_egui.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
