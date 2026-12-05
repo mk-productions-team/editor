@@ -1,1 +1,10 @@
-pub(super) fn draw() {}
+use bevy::prelude::*;
+use bevy_egui::{EguiContexts, egui};
+
+pub(super) fn draw(mut contexts: EguiContexts, mut commands: Commands) {
+    let Ok(context) = contexts.ctx_mut() else {
+        return;
+    };
+
+    egui::Window::new("Explorer").show(context, |ui| {});
+}

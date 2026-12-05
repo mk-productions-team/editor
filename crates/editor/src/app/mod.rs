@@ -1,4 +1,4 @@
-use crate::interface::InterfacePlugin;
+use crate::{camera::CameraPlugin, interface::InterfacePlugin, lighting::LightingPlugin};
 use anyhow::{Result, ensure};
 use bevy::prelude::*;
 
@@ -16,7 +16,7 @@ pub fn run() -> Result<()> {
             primary_window: Some(window),
             ..default()
         }))
-        .add_plugins(InterfacePlugin)
+        .add_plugins((InterfacePlugin, CameraPlugin, LightingPlugin))
         .run();
 
     ensure!(exit.is_success(), "Application exited with {exit:?}");
