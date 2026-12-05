@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/editor", "crates/editor_ui"]
+members = ["crates/editor", "crates/editor_shared", "crates/editor_ui"]
 
 [workspace.package]
 version = "0.1.0"
@@ -9,9 +9,11 @@ edition = "2024"
 [workspace.dependencies]
 # Internal dependencies
 editor_ui = { path = "crates/editor_ui" }
+editor_shared = { path = "crates/editor_shared" }
 
 # External dependencies
 bevy = "=0.20.0"
 bevy_egui = "=0.43.1"
 thiserror = "2"
 anyhow = "1.0"
+bevy_panorbit_camera = { git = "https://github.com/Plonq/bevy_panorbit_camera.git", rev = "09f2cdf7df7745efefab7054b8ed96e75d3be06a", features = ["bevy_egui"] }

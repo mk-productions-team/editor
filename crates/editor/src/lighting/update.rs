@@ -1,5 +1,5 @@
-use super::TimeOfDay;
 use bevy::prelude::*;
+use editor_shared::prelude::TimeOfDay;
 use std::f32::consts::TAU;
 
 pub(super) fn update_time_of_day(

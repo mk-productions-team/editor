@@ -2,20 +2,9 @@ mod startup;
 mod update;
 
 use bevy::prelude::*;
+use editor_shared::prelude::TimeOfDay;
 use startup::startup_lighting;
 use update::update_time_of_day;
-
-/// Current time of day in hours (`0.0..=24.0`).
-#[derive(Resource, Debug, Clone, Copy)]
-pub struct TimeOfDay {
-    pub hours: f32,
-}
-
-impl Default for TimeOfDay {
-    fn default() -> Self {
-        Self { hours: 12.0 }
-    }
-}
 
 pub struct LightingPlugin;
 

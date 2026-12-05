@@ -6,5 +6,7 @@ pub(super) fn draw(mut contexts: EguiContexts, mut commands: Commands) {
         return;
     };
 
-    egui::Window::new("Tools").show(context, |ui| {});
+    egui::Window::new("Tools").show(context, |ui| {
+        ui.heading("Tool Options");
+    });
 }

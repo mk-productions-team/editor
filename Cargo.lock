@@ -1375,6 +1375,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bff34eb29ff4b8a8688bc7299f14fb6b597461ca80fec03ed7d22939ab33e48f"
 
 [[package]]
+name = "bevy_panorbit_camera"
+version = "0.36.0"
+source = "git+https://github.com/Plonq/bevy_panorbit_camera.git?rev=09f2cdf7df7745efefab7054b8ed96e75d3be06a#09f2cdf7df7745efefab7054b8ed96e75d3be06a"
+dependencies = [
+ "bevy",
+ "bevy_egui",
+]
+
+[[package]]
 name = "bevy_pbr"
 version = "0.20.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2633,8 +2642,17 @@ dependencies = [
  "anyhow",
  "bevy",
  "bevy_egui",
+ "bevy_panorbit_camera",
+ "editor_shared",
  "editor_ui",
  "thiserror 2.0.21",
+]
+
+[[package]]
+name = "editor_shared"
+version = "0.1.0"
+dependencies = [
+ "bevy",
 ]
 
 [[package]]
@@ -2643,6 +2661,7 @@ version = "0.1.0"
 dependencies = [
  "bevy",
  "bevy_egui",
+ "editor_shared",
  "thiserror 2.0.21",
 ]
 
